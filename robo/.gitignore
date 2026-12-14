@@ -1,0 +1,15 @@
+# Ambientes virtuais e cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Segredos e configurações locais
+.env
+
+# Estado de execução e saídas geradas pelo robô
+estado/
+saida/
+*.log
